@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Windows build output
+desktop/release/
+desktop/build/icon-*.png
+*.blockmap
+
+# Android build output
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/*.keystore
+android/keystore.properties
+
+# Compiled artifacts are not source
+*.apk
+*.aab
+*.exe
+
+# Logs
+*.log
+npm-debug.log*

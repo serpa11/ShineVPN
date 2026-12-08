@@ -1,0 +1,64 @@
+{
+  "name": "shine-vpn",
+  "productName": "Shine VPN",
+  "version": "1.0.0",
+  "description": "Shine VPN for Windows - a free, bring-your-own-WireGuard-config VPN client.",
+  "main": "src/main/main.js",
+  "author": {
+    "name": "Shine"
+  },
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "flags": "node scripts/fetch-flags.js",
+    "build": "electron-builder --win nsis --x64",
+    "build:dir": "electron-builder --win nsis --x64 --dir",
+    "icon": "node scripts/make-icon.js"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.shine.vpn",
+    "productName": "Shine VPN",
+    "copyright": "Copyright 2026 Shine",
+    "asar": true,
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "package.json",
+      "!**/*.map"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "ShineVPNSetup-${version}.${ext}",
+      "requestedExecutionLevel": "asInvoker",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Shine VPN",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true,
+      "artifactName": "ShineVPNSetup-${version}.${ext}"
+    }
+  }
+}

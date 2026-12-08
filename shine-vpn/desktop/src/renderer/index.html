@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>Shine VPN</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Native caption buttons are overlaid top-right by Windows; this strip
+       provides the drag region beneath them. -->
+  <div class="titlebar" id="titlebar"></div>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-name">Shine <em>VPN</em></span>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-item is-active" data-view="connect">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6.2v5.1c0 4.4 3.1 8.5 7.5 9.7 4.4-1.2 7.5-5.3 7.5-9.7V6.2L12 3Z"/></svg>
+          <span>Connect</span>
+        </button>
+        <button class="nav-item" data-view="servers">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>
+          <span>Servers</span>
+        </button>
+        <button class="nav-item" data-view="settings">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1A1.6 1.6 0 0 0 9 19.4a1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1A1.6 1.6 0 0 0 4.6 9a1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1Z"/></svg>
+          <span>Settings</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="foot-sub" id="footSub">Bring your own config</div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <!-- ==================================================== CONNECT -->
+      <section class="view is-active" id="view-connect">
+        <div class="connect" id="connectBody"></div>
+      </section>
+
+      <!-- ==================================================== SERVERS -->
+      <section class="view" id="view-servers">
+        <div class="servers">
+          <div class="servers-head">
+            <div class="field field-search">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+              <input id="search" type="text" placeholder="Search 246 countries" autocomplete="off" spellcheck="false">
+            </div>
+            <button class="btn btn-primary" id="importBtn">Import configs</button>
+          </div>
+          <div class="servers-list" id="serversList"></div>
+        </div>
+      </section>
+
+      <!-- =================================================== SETTINGS -->
+      <section class="view" id="view-settings">
+        <div class="settings" id="settingsBody"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Drag & drop target -->
+  <div class="dropzone" id="dropzone" hidden>
+    <div class="dropzone-inner">Drop <code>.conf</code> files to import</div>
+  </div>
+
+  <div class="toast-wrap" id="toastWrap"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

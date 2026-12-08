@@ -1,0 +1,545 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AB0000000000000000000001 /* ShineVPNApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0000000000000000000001 /* ShineVPNApp.swift */; };
+		AB0000000000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0000000000000000000002 /* RootView.swift */; };
+		AB0000000000000000000003 /* ConnectScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0000000000000000000003 /* ConnectScreen.swift */; };
+		AB0000000000000000000004 /* ServersScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0000000000000000000004 /* ServersScreen.swift */; };
+		AB0000000000000000000005 /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0000000000000000000005 /* SettingsScreen.swift */; };
+		AB0000000000000000000006 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0000000000000000000006 /* Components.swift */; };
+		AB0000000000000000000007 /* Glass.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0000000000000000000007 /* Glass.swift */; };
+		AB0000000000000000000008 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0000000000000000000008 /* AppModel.swift */; };
+		AB0000000000000000000009 /* ConfigStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0000000000000000000009 /* ConfigStore.swift */; };
+		AB000000000000000000000A /* TunnelManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB000000000000000000000A /* TunnelManager.swift */; };
+		AB000000000000000000000B /* Countries.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB000000000000000000000B /* Countries.swift */; };
+		AB000000000000000000000C /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB000000000000000000000C /* AppGroup.swift */; };
+		AB000000000000000000000D /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB000000000000000000000C /* AppGroup.swift */; };
+		AB000000000000000000000E /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB000000000000000000000D /* PacketTunnelProvider.swift */; };
+		AB000000000000000000000F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FB000000000000000000000E /* Assets.xcassets */; };
+		AB0000000000000000000010 /* countries.json in Resources */ = {isa = PBXBuildFile; fileRef = FB000000000000000000000F /* countries.json */; };
+		AB0000000000000000000011 /* ShineVPNTunnel.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = FB0000000000000000000011 /* ShineVPNTunnel.appex */; };
+		AB0000000000000000000012 /* WireGuardKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1C0000000000000000000002 /* WireGuardKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1C0000000000000000000010 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EB0000000000000000000004 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB0000000000000000000002;
+			remoteInfo = ShineVPNTunnel;
+		};
+		1C0000000000000000000011 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EB0000000000000000000004 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB0000000000000000000003;
+			remoteInfo = WireGuardGoBridgeiOS;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CB0000000000000000000004 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AB0000000000000000000011 /* ShineVPNTunnel.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		FB0000000000000000000001 /* ShineVPNApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShineVPNApp.swift; sourceTree = "<group>"; };
+		FB0000000000000000000002 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		FB0000000000000000000003 /* ConnectScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectScreen.swift; sourceTree = "<group>"; };
+		FB0000000000000000000004 /* ServersScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServersScreen.swift; sourceTree = "<group>"; };
+		FB0000000000000000000005 /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScreen.swift; sourceTree = "<group>"; };
+		FB0000000000000000000006 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		FB0000000000000000000007 /* Glass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glass.swift; sourceTree = "<group>"; };
+		FB0000000000000000000008 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		FB0000000000000000000009 /* ConfigStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigStore.swift; sourceTree = "<group>"; };
+		FB000000000000000000000A /* TunnelManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunnelManager.swift; sourceTree = "<group>"; };
+		FB000000000000000000000B /* Countries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Countries.swift; sourceTree = "<group>"; };
+		FB000000000000000000000C /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroup.swift; sourceTree = "<group>"; };
+		FB000000000000000000000D /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		FB000000000000000000000E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FB000000000000000000000F /* countries.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = countries.json; sourceTree = "<group>"; };
+		FB0000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FB0000000000000000000011 /* ShineVPNTunnel.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShineVPNTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB0000000000000000000012 /* ShineVPNTunnel.appex */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.app-extension"; path = ShineVPNTunnel.appex; sourceTree = "<group>"; };
+		FB0000000000000000000013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FB0000000000000000000014 /* ShineVPN.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShineVPN.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB0000000000000000000015 /* ShineVPN.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShineVPN.entitlements; sourceTree = "<group>"; };
+		FB0000000000000000000016 /* ShineVPNTunnel.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShineVPNTunnel.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CB0000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB0000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB0000000000000000000012 /* WireGuardKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DB0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				DB0000000000000000000002 /* ShineVPN */,
+				DB0000000000000000000003 /* ShineVPNTunnel */,
+				DB0000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DB0000000000000000000002 /* ShineVPN */ = {
+			isa = PBXGroup;
+			children = (
+				FB0000000000000000000001 /* ShineVPNApp.swift */,
+				FB0000000000000000000002 /* RootView.swift */,
+				FB0000000000000000000003 /* ConnectScreen.swift */,
+				FB0000000000000000000004 /* ServersScreen.swift */,
+				FB0000000000000000000005 /* SettingsScreen.swift */,
+				FB0000000000000000000006 /* Components.swift */,
+				FB0000000000000000000007 /* Glass.swift */,
+				FB0000000000000000000008 /* AppModel.swift */,
+				FB0000000000000000000009 /* ConfigStore.swift */,
+				FB000000000000000000000A /* TunnelManager.swift */,
+				FB000000000000000000000B /* Countries.swift */,
+				FB000000000000000000000C /* AppGroup.swift */,
+				FB000000000000000000000F /* countries.json */,
+				FB000000000000000000000E /* Assets.xcassets */,
+				FB0000000000000000000010 /* Info.plist */,
+				FB0000000000000000000015 /* ShineVPN.entitlements */,
+			);
+			path = ShineVPN;
+			sourceTree = "<group>";
+		};
+		DB0000000000000000000003 /* ShineVPNTunnel */ = {
+			isa = PBXGroup;
+			children = (
+				FB000000000000000000000D /* PacketTunnelProvider.swift */,
+				FB0000000000000000000013 /* Info.plist */,
+				FB0000000000000000000016 /* ShineVPNTunnel.entitlements */,
+			);
+			path = ShineVPNTunnel;
+			sourceTree = "<group>";
+		};
+		DB0000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FB0000000000000000000014 /* ShineVPN.app */,
+				FB0000000000000000000011 /* ShineVPNTunnel.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EB0000000000000000000001 /* ShineVPN */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FC0000000000000000000002 /* Build configuration list for PBXNativeTarget "ShineVPN" */;
+			buildPhases = (
+				CB0000000000000000000002 /* Sources */,
+				CB0000000000000000000001 /* Frameworks */,
+				CB0000000000000000000003 /* Resources */,
+				CB0000000000000000000004 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1C0000000000000000000012 /* PBXTargetDependency */,
+			);
+			name = ShineVPN;
+			productName = ShineVPN;
+			productReference = FB0000000000000000000014 /* ShineVPN.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EB0000000000000000000002 /* ShineVPNTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FC0000000000000000000003 /* Build configuration list for PBXNativeTarget "ShineVPNTunnel" */;
+			buildPhases = (
+				CB0000000000000000000006 /* Sources */,
+				CB0000000000000000000005 /* Frameworks */,
+				CB0000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1C0000000000000000000013 /* PBXTargetDependency */,
+			);
+			name = ShineVPNTunnel;
+			packageProductDependencies = (
+				1C0000000000000000000002 /* WireGuardKit */,
+			);
+			productName = ShineVPNTunnel;
+			productReference = FB0000000000000000000011 /* ShineVPNTunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EB0000000000000000000004 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					EB0000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					EB0000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = FC0000000000000000000001 /* Build configuration list for PBXProject "ShineVPN" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DB0000000000000000000001;
+			packageReferences = (
+				1C0000000000000000000001 /* XCRemoteSwiftPackageReference "wireguard-apple" */,
+			);
+			productRefGroup = DB0000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EB0000000000000000000001 /* ShineVPN */,
+				EB0000000000000000000002 /* ShineVPNTunnel */,
+				EB0000000000000000000003 /* WireGuardGoBridgeiOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CB0000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB000000000000000000000F /* Assets.xcassets in Resources */,
+				AB0000000000000000000010 /* countries.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB0000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CB0000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB0000000000000000000001 /* ShineVPNApp.swift in Sources */,
+				AB0000000000000000000002 /* RootView.swift in Sources */,
+				AB0000000000000000000003 /* ConnectScreen.swift in Sources */,
+				AB0000000000000000000004 /* ServersScreen.swift in Sources */,
+				AB0000000000000000000005 /* SettingsScreen.swift in Sources */,
+				AB0000000000000000000006 /* Components.swift in Sources */,
+				AB0000000000000000000007 /* Glass.swift in Sources */,
+				AB0000000000000000000008 /* AppModel.swift in Sources */,
+				AB0000000000000000000009 /* ConfigStore.swift in Sources */,
+				AB000000000000000000000A /* TunnelManager.swift in Sources */,
+				AB000000000000000000000B /* Countries.swift in Sources */,
+				AB000000000000000000000C /* AppGroup.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB0000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB000000000000000000000E /* PacketTunnelProvider.swift in Sources */,
+				AB000000000000000000000D /* AppGroup.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1C0000000000000000000012 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB0000000000000000000002 /* ShineVPNTunnel */;
+			targetProxy = 1C0000000000000000000010 /* PBXContainerItemProxy */;
+		};
+		1C0000000000000000000013 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB0000000000000000000003 /* WireGuardGoBridgeiOS */;
+			targetProxy = 1C0000000000000000000011 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FD0000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FD0000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FD0000000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ShineVPN/ShineVPN.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ShineVPN/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shine.vpn;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FD0000000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ShineVPN/ShineVPN.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ShineVPN/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shine.vpn;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FD0000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShineVPNTunnel/ShineVPNTunnel.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ShineVPNTunnel/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shine.vpn.tunnel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FD000000000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShineVPNTunnel/ShineVPNTunnel.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ShineVPNTunnel/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shine.vpn.tunnel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FD000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		FD000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FC0000000000000000000001 /* Build configuration list for PBXProject "ShineVPN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD0000000000000000000005 /* Debug */,
+				FD0000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FC0000000000000000000002 /* Build configuration list for PBXNativeTarget "ShineVPN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD0000000000000000000007 /* Debug */,
+				FD0000000000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FC0000000000000000000003 /* Build configuration list for PBXNativeTarget "ShineVPNTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD0000000000000000000009 /* Debug */,
+				FD000000000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FC0000000000000000000004 /* Build configuration list for PBXLegacyTarget "WireGuardGoBridgeiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD000000000000000000000B /* Debug */,
+				FD000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1C0000000000000000000001 /* XCRemoteSwiftPackageReference "wireguard-apple" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://git.zx2c4.com/wireguard-apple";
+			requirement = {
+				kind = branch;
+				branch = master;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1C0000000000000000000002 /* WireGuardKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C0000000000000000000001 /* XCRemoteSwiftPackageReference "wireguard-apple" */;
+			productName = WireGuardKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin PBXLegacyTarget section */
+		EB0000000000000000000003 /* WireGuardGoBridgeiOS */ = {
+			isa = PBXLegacyTarget;
+			buildArgumentsString = "";
+			buildConfigurationList = FC0000000000000000000004 /* Build configuration list for PBXLegacyTarget "WireGuardGoBridgeiOS" */;
+			buildToolPath = "/usr/bin/make";
+			buildWorkingDirectory = "${BUILD_DIR%Build/*}SourcePackages/checkouts/wireguard-apple/Sources/WireGuardKitGo";
+			name = WireGuardGoBridgeiOS;
+			productName = WireGuardGoBridgeiOS;
+			productType = "";
+		};
+/* End PBXLegacyTarget section */
+	};
+	rootObject = EB0000000000000000000004 /* Project object */;
+}
