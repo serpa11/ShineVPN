@@ -49,6 +49,10 @@ npm start          # run
 npm run build      # NSIS installer into release/
 ```
 
+`build/icon.ico` is committed, so a normal build needs nothing extra. `npm run
+icon` regenerates it: the script draws the power glyph itself rather than
+reading an image, because the repo has no bitmap asset to start from.
+
 The app drives the official WireGuard client, so it has to be installed once.
 It is free and open source; Settings shows where it found it and offers to
 download it if missing.
@@ -78,6 +82,12 @@ powershell -ExecutionPolicy Bypass -File build-apk.ps1
 `-Release` builds a release APK, `-Install` also installs it over `adb`.
 The script locates the JDK, Gradle and Android SDK itself and takes
 `-JavaHome` / `-Gradle` / `-Sdk` to override.
+
+A release APK is signed with `android/shine-release.keystore`, whose path and
+passwords are read from `android/keystore.properties`. Both files are
+gitignored, so the key never enters history. Neither is required to build:
+without them the release build falls back to the debug key instead of failing,
+and a fresh clone still compiles.
 
 - **minSdk 31**, i.e. Android 12 and up. Android 11 and below are not
   supported.

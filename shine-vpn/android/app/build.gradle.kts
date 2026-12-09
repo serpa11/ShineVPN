@@ -1,3 +1,7 @@
+// Import rather than `java.util.Properties()`: inside a build script `java`
+// resolves to the Java plugin extension, so the fully-qualified form fails.
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -9,6 +13,13 @@ android {
     // 36 so the current Compose/Material 3 libraries compile; the *runtime*
     // floor is minSdk below.
     compileSdk = 36
+
+    // Read once, outside the android block, so signingConfigs can use it.
+    // The file and the keystore it points at are both gitignored.
+    val keystoreProperties = Properties().apply {
+        val file = rootProject.file("keystore.properties")
+        if (file.exists()) file.inputStream().use { load(it) }
+    }
 
     defaultConfig {
         applicationId = "com.shine.vpn"
@@ -23,11 +34,44 @@ android {
         vectorDrawables { useSupportLibrary = true }
     }
 
+    signingConfigs {
+        create("release") {
+            storeFile = rootProject.file(
+                keystoreProperties.getProperty("storeFile", "shine-release.keystore"),
+            )
+            storePassword = keystoreProperties.getProperty("storePassword")
+            keyAlias = keystoreProperties.getProperty("keyAlias", "shine")
+            keyPassword = keystoreProperties.getProperty("keyPassword", storePassword)
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            // A fresh clone has no keystore, so it falls back to the debug key
+            // rather than failing outright. Drop keystore.properties next to
+            // this file to produce an installable release build.
+            signingConfig = if (rootProject.file("keystore.properties").exists()) {
+                signingConfigs.getByName("release")
+            } else {
+                signingConfigs.getByName("debug")
+            }
         }
+    }
+
+    lint {
+        // AGP 8.7.3's bundled lint dies with IncompatibleClassChangeError
+        // inside androidx.lifecycle's NonNullableMutableLiveDataDetector: that
+        // detector is compiled against a newer Kotlin analysis API than the
+        // 2.0.21 this project builds with, so it sees a class where it expects
+        // an interface. The crash aborts lintVitalRelease *after* packageRelease,
+        // which turns an otherwise successful build into a failure.
+        //
+        // The detector only inspects LiveData, and this app has none (it is
+        // Compose + StateFlow throughout), so switching it off costs nothing.
+        // The rest of lint stays enabled.
+        disable.add("NullSafeMutableLiveData")
     }
 
     compileOptions {
@@ -51,8 +95,10 @@ android {
 }
 
 dependencies {
-    // Pinned to a BOM whose Material 3 (1.4.0) ships the expressive motion
-    // scheme and the expanded shape scale this UI is built on.
+    // Pinned to a BOM whose Material 3 is 1.4.0, which is the version the
+    // shapes and typography here were written against. Material 3's expressive
+    // MotionScheme is internal in 1.4.0, so the bounce is declared explicitly
+    // in Theme.kt (ShineMotion) instead of being borrowed from the library.
     val composeBom = platform("androidx.compose:compose-bom:2026.06.01")
     implementation(composeBom)
 
